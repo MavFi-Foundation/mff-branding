@@ -1,57 +1,6 @@
-# MavFi Foundation private repository Copilot instructions
+# MavFi Foundation Copilot instructions
 
 <!-- Shared public instruction source commit: e595932cbe411203d8f2fa6bd9d59a2bd0ad9a05; local update pending review. -->
-<!-- Shared private instruction source commit: 4ec325e0f0f547e0a7ae8c83d9da372de02aec48; local update pending review. -->
-<!-- BEGIN shared private instructions -->
-Apply these instructions to all work, especially reviews, when this file is
-available. Also apply the public instructions in
-`MavFi-Foundation/.github/.github/copilot-instructions.md`. These files
-are not automatically inherited by other repositories.
-
-Before relying on a copied private instruction block, compare it with the
-current default-branch version of
-`MavFi-Foundation/.github-private/.github/copilot-instructions.md` when
-authorized and accessible. If it differs, is missing, or cannot be checked,
-report the limitation privately to an authorized maintainer. Do not claim
-that a review used current private guidance without verification.
-
-## Required context
-
-- Consult the task-relevant policies, recommendations, decisions, and project
-  guidance in `mff-docs-public`, `mff-docs-private`, and the repository being
-  changed. For website work, consider the publishing guidance in
-  `mff-public-website` even though its source is private. Check whether each
-  source is adopted, proposed, or a draft, and honor its actual scope.
-- Check current governing records and approval status before relying on
-  governance or legal claims. Draft 501(c)(3) materials are not evidence of
-  adoption or tax-exempt recognition. Seek qualified advice when needed;
-  never claim that an AI review establishes legal compliance.
-- Access is not guaranteed. If a relevant source is unavailable, do not
-  infer its contents or claim a complete review. Report the limitation in
-  an appropriately private setting and request an authorized maintainer.
-
-## Disclosure boundary
-
-- Never put private-source information or private repository names in public
-  output, including review comments, PR descriptions, commits, branches, logs,
-  generated artifacts, or deployed websites. Treat uncertain destinations
-  as public. Do not assume that material is publishable because a repository
-  is private or a draft is labeled public.
-- Use independently verifiable public sources and required approvals for
-  public statements. Do not reveal private details indirectly through an
-  explanation, citation, suggested fix, identifier, or inference.
-- For a finding dependent on private information, use the private handoff in
-  `mff-docs-private` under "Private review handoff". Create or update a
-  restricted record only when authorized and when its audience is entitled
-  to the information; otherwise ask an authorized maintainer to do so.
-  Do not store credentials, sensitive personal data, or restricted records
-  there. Use a more restricted approved channel if needed.
-- A public comment must contain only the generic handoff text and an opaque,
-  non-sensitive reference if one has been recorded. Never include a private
-  link or explanation. If a record cannot be made, use the documented
-  fallback and explicitly report the limitation privately. Do not claim a
-  record, notification, or review happened unless it actually did.
-<!-- END shared private instructions -->
 
 <!-- BEGIN shared public instructions -->
 Apply these instructions to all work, including code review. Check the
